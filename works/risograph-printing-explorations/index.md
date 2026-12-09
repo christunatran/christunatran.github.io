@@ -14,3 +14,9 @@
 <img src="/works/risograph-printing-explorations/assets/foodbox-preview.jpg" alt="foodbox riso print preview">
 </div>
 
+
+**print 3: collections**
+<div class="img-grid img-grid--2 media-pair">
+<video src="/works/risograph-printing-explorations/assets/zine-collection-1-loop.mp4" autoplay muted loop playsinline></video>
+<video src="/works/risograph-printing-explorations/assets/zine-collection-2-loop.mp4" autoplay muted loop playsinline></video>
+</div>
