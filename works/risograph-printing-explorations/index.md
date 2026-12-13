@@ -20,3 +20,9 @@
 <video src="/works/risograph-printing-explorations/assets/zine-collection-1-loop.mp4" autoplay muted loop playsinline></video>
 <video src="/works/risograph-printing-explorations/assets/zine-collection-2-loop.mp4" autoplay muted loop playsinline></video>
 </div>
+
+**exhibition**
+
+these risograph prints and animation pieces were exhibited at PrintErr alongside my classmates under professor Tega Brain.
+
+<img src="/works/risograph-printing-explorations/assets/printerr-exhibition.jpg" alt="PrintErr exhibition wall listing the exhibiting students, including tunapee">
